@@ -1,0 +1,95 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f0f2f5;
+  font-family: 'Arial', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* Changed to flex-start for better layout */
+  height: 100vh;
+  padding: 20px; /* Added padding for better spacing */
+}
+
+.App {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  width: 300px;
+  max-height: 80vh; /* Added max height for scrolling */
+  overflow-y: auto; /* Added scroll if content exceeds max height */
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center; /* Centered title */
+}
+
+.input-container {
+  display: flex;
+  justify-content: space-between; /* Flex for better spacing */
+  margin-bottom: 20px; /* Spacing below input */
+}
+
+input {
+  padding: 10px;
+  width: calc(100% - 110px); /* Adjusted width to accommodate button */
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-right: 10px; /* Spacing between input and button */
+}
+
+button {
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f9f9f9;
+  padding: 10px;
+  border: 1px solid #e0e0e0;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+li span {
+  flex: 1;
+  text-align: left;
+  color: #333;
+  font-size: 16px;
+}
+
+.delete-btn {
+  background-color: red;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: darkred;
+}
