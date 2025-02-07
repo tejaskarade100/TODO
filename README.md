@@ -14,7 +14,6 @@ A simple, intuitive todo application built using the MERN (MongoDB, Express.js, 
 - Node.js - Runtime environment
 - Express.js - Web application framework
 - MongoDB - NoSQL database
-- Mongoose - MongoDB object modeling
 - JWT - For authentication
 
 ## ⚙️ Installation and Setup
